@@ -439,6 +439,7 @@ paths:
             example: true
           required: false
       requestBody:
+        required: true
         content:
           application/json:
             schema:
