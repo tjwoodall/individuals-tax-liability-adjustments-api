@@ -177,7 +177,7 @@ paths:
                     additionalProperties: false
                   taxRefundedOrSetOff:
                     type: object
-                    description: '[Test only] Object containing details of Income Tax refunded or set off by HMRC or Jobcentre Plus during the tax year.'
+                    description: Object containing details of Income Tax refunded or set off by HMRC or Jobcentre Plus during the tax year.
                     properties:
                       amount:
                         type: number
@@ -474,7 +474,7 @@ paths:
                   additionalProperties: false
                 taxRefundedOrSetOff:
                   type: object
-                  description: '[Test only] Object containing details of Income Tax refunded or set off by HMRC or Jobcentre Plus during the tax year.'
+                  description: Object containing details of Income Tax refunded or set off by HMRC or Jobcentre Plus during the tax year.
                   properties:
                     amount:
                       type: number
